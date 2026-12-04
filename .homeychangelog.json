@@ -13,5 +13,9 @@
   },
   "0.2.4": {
     "en": "Links to source code and issue tracker on GitHub; updated description."
+  },
+  "0.2.5": {
+    "en": "New app and device images, new app icon, shorter description.",
+    "nl": "Nieuwe app- en apparaatafbeeldingen, nieuw app-icoon, kortere beschrijving."
   }
 }
