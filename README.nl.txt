@@ -1,3 +1,3 @@
-Haal de apparaten van je Nice Yubii Home of Fibaro Home Center 3 naar Homey en gebruik ze in je Flows, rechtstreeks via je eigen netwerk zonder cloud ertussen. Rolluiken, zonwering, poorten, lampen, stekkers en sensoren verschijnen in Homey als gewone apparaten, en Homey vindt je hub vanzelf bij het toevoegen. Rolluiken zijn volledig getest; de andere apparaattypen zijn nog in beta en werken misschien nog niet met elk model.
+Bedien de rolluiken en zonwering van je Nice Yubii Home of Fibaro Home Center 3 vanuit Homey en gebruik ze in je Flows, rechtstreeks via je eigen netwerk zonder cloud ertussen. Open, sluit en stop ze, en laat Homey je hub vanzelf vinden bij het toevoegen.
 
 Nice-rolluiken met eenrichtingsradio melden niet terug of ze open of dicht staan, daarom toont Homey de laatst gegeven opdracht. Dit is een onofficiële app en is niet gemaakt door Nice of Fibaro.

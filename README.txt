@@ -1,3 +1,3 @@
-Bring the devices of your Nice Yubii Home or Fibaro Home Center 3 into Homey and use them in your Flows, straight over your local network without a cloud in between. Roller shutters, awnings, gates, lights, plugs and sensors appear in Homey as regular devices, and Homey finds your hub automatically when you add them. Shutters are fully tested; the other device types are in beta and may not yet work with every model.
+Control the roller shutters and awnings of your Nice Yubii Home or Fibaro Home Center 3 from Homey and use them in your Flows, straight over your local network without a cloud in between. Open, close and stop them from Homey, and let Homey find your hub automatically when you add them.
 
 Nice one-way radio shutters do not report back whether they are open or closed, so Homey shows the last command that was sent. This is an unofficial app and is not made by Nice or Fibaro.

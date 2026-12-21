@@ -8,13 +8,9 @@ App ID: `nl.it-worx.yubii` · Test version: <https://homey.app/a/nl.it-worx.yubi
 
 | Device | Homey | Status |
 |---|---|---|
-| Shutters / blinds / awnings (incl. Nice one-way RF) | open, close, stop; position slider when the shutter reports its position | tested |
-| Gates / garage doors (Nice) | open, close, stop flow card | beta |
-| Lights / dimmers | on/off, dim | beta |
-| Switches / plugs | on/off, power and energy when measured | beta |
-| Sensors | motion, door/window, water, smoke, heat, CO, temperature, humidity, light, battery, tamper | beta |
+| Shutters / blinds / awnings (incl. Nice one-way RF) | open, close, stop; position slider when the shutter reports its position (untested) | tested |
 
-*Beta* = implemented against the HC3 REST API but not yet verified on real hardware. Reports are welcome.
+Support for gates/garage doors, lights/dimmers, switches/plugs and sensors exists in the branch `beta-alle-apparaten` but is not part of the published app until it has been verified on real hardware.
 
 ## How it works
 

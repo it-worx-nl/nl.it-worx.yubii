@@ -1,7 +1,7 @@
 {
   "_comment": "This file is generated. Please edit .homeycompose/app.json instead.",
   "id": "nl.it-worx.yubii",
-  "version": "0.2.5",
+  "version": "0.3.0",
   "compatibility": ">=12.0.0",
   "sdk": 3,
   "platforms": [
@@ -12,8 +12,8 @@
     "nl": "Yubii Home & Fibaro HC3"
   },
   "description": {
-    "en": "Your Yubii or Fibaro hub, right at home in Homey",
-    "nl": "Je Yubii- of Fibaro-hub, helemaal thuis in Homey"
+    "en": "Your shutters and awnings, smart and local",
+    "nl": "Je rolluiken en zonwering, slim en lokaal bediend"
   },
   "category": [
     "appliances"
@@ -50,12 +50,7 @@
       "shutter",
       "roller shutter",
       "blinds",
-      "local",
-      "gate",
-      "garage door",
-      "light",
-      "dimmer",
-      "sensor"
+      "local"
     ],
     "nl": [
       "Yubii",
@@ -68,267 +63,14 @@
       "rolluik",
       "rolluiken",
       "zonwering",
-      "lokaal",
-      "poort",
-      "garagedeur",
-      "lamp",
-      "dimmer",
-      "sensor"
+      "lokaal"
     ]
   },
   "source": "https://github.com/it-worx-nl/nl.it-worx.yubii",
   "bugs": {
     "url": "https://github.com/it-worx-nl/nl.it-worx.yubii/issues"
   },
-  "flow": {
-    "actions": [
-      {
-        "title": {
-          "en": "Stop",
-          "nl": "Stop"
-        },
-        "hint": {
-          "en": "Stop the gate or garage door",
-          "nl": "Stop de poort of garagedeur"
-        },
-        "args": [
-          {
-            "type": "device",
-            "name": "device",
-            "filter": "driver_id=garagedoor"
-          }
-        ],
-        "id": "garagedoor_stop"
-      }
-    ]
-  },
   "drivers": [
-    {
-      "platforms": [
-        "local"
-      ],
-      "connectivity": [
-        "lan"
-      ],
-      "pair": [
-        {
-          "id": "connect"
-        },
-        {
-          "id": "list_devices",
-          "template": "list_devices",
-          "navigation": {
-            "next": "add_devices"
-          }
-        },
-        {
-          "id": "add_devices",
-          "template": "add_devices"
-        }
-      ],
-      "name": {
-        "en": "Gate / garage door",
-        "nl": "Poort / garagedeur"
-      },
-      "class": "garagedoor",
-      "capabilities": [
-        "garagedoor_closed"
-      ],
-      "images": {
-        "small": "/drivers/garagedoor/assets/images/small.png",
-        "large": "/drivers/garagedoor/assets/images/large.png",
-        "xlarge": "/drivers/garagedoor/assets/images/xlarge.png"
-      },
-      "settings": [
-        {
-          "type": "group",
-          "label": {
-            "en": "Hub connection",
-            "nl": "Verbinding met de hub"
-          },
-          "children": [
-            {
-              "id": "host",
-              "type": "text",
-              "label": {
-                "en": "IP address",
-                "nl": "IP-adres"
-              },
-              "value": ""
-            },
-            {
-              "id": "username",
-              "type": "text",
-              "label": {
-                "en": "Username",
-                "nl": "Gebruikersnaam"
-              },
-              "value": ""
-            },
-            {
-              "id": "password",
-              "type": "password",
-              "label": {
-                "en": "Password",
-                "nl": "Wachtwoord"
-              },
-              "value": ""
-            }
-          ]
-        }
-      ],
-      "id": "garagedoor"
-    },
-    {
-      "platforms": [
-        "local"
-      ],
-      "connectivity": [
-        "lan"
-      ],
-      "pair": [
-        {
-          "id": "connect"
-        },
-        {
-          "id": "list_devices",
-          "template": "list_devices",
-          "navigation": {
-            "next": "add_devices"
-          }
-        },
-        {
-          "id": "add_devices",
-          "template": "add_devices"
-        }
-      ],
-      "name": {
-        "en": "Light / dimmer",
-        "nl": "Lamp / dimmer"
-      },
-      "class": "light",
-      "capabilities": [
-        "onoff"
-      ],
-      "images": {
-        "small": "/drivers/light/assets/images/small.png",
-        "large": "/drivers/light/assets/images/large.png",
-        "xlarge": "/drivers/light/assets/images/xlarge.png"
-      },
-      "settings": [
-        {
-          "type": "group",
-          "label": {
-            "en": "Hub connection",
-            "nl": "Verbinding met de hub"
-          },
-          "children": [
-            {
-              "id": "host",
-              "type": "text",
-              "label": {
-                "en": "IP address",
-                "nl": "IP-adres"
-              },
-              "value": ""
-            },
-            {
-              "id": "username",
-              "type": "text",
-              "label": {
-                "en": "Username",
-                "nl": "Gebruikersnaam"
-              },
-              "value": ""
-            },
-            {
-              "id": "password",
-              "type": "password",
-              "label": {
-                "en": "Password",
-                "nl": "Wachtwoord"
-              },
-              "value": ""
-            }
-          ]
-        }
-      ],
-      "id": "light"
-    },
-    {
-      "platforms": [
-        "local"
-      ],
-      "connectivity": [
-        "lan"
-      ],
-      "pair": [
-        {
-          "id": "connect"
-        },
-        {
-          "id": "list_devices",
-          "template": "list_devices",
-          "navigation": {
-            "next": "add_devices"
-          }
-        },
-        {
-          "id": "add_devices",
-          "template": "add_devices"
-        }
-      ],
-      "name": {
-        "en": "Sensor",
-        "nl": "Sensor"
-      },
-      "class": "sensor",
-      "capabilities": [],
-      "images": {
-        "small": "/drivers/sensor/assets/images/small.png",
-        "large": "/drivers/sensor/assets/images/large.png",
-        "xlarge": "/drivers/sensor/assets/images/xlarge.png"
-      },
-      "settings": [
-        {
-          "type": "group",
-          "label": {
-            "en": "Hub connection",
-            "nl": "Verbinding met de hub"
-          },
-          "children": [
-            {
-              "id": "host",
-              "type": "text",
-              "label": {
-                "en": "IP address",
-                "nl": "IP-adres"
-              },
-              "value": ""
-            },
-            {
-              "id": "username",
-              "type": "text",
-              "label": {
-                "en": "Username",
-                "nl": "Gebruikersnaam"
-              },
-              "value": ""
-            },
-            {
-              "id": "password",
-              "type": "password",
-              "label": {
-                "en": "Password",
-                "nl": "Wachtwoord"
-              },
-              "value": ""
-            }
-          ]
-        }
-      ],
-      "id": "sensor"
-    },
     {
       "platforms": [
         "local"
@@ -454,82 +196,6 @@
         }
       ],
       "id": "shutter"
-    },
-    {
-      "platforms": [
-        "local"
-      ],
-      "connectivity": [
-        "lan"
-      ],
-      "pair": [
-        {
-          "id": "connect"
-        },
-        {
-          "id": "list_devices",
-          "template": "list_devices",
-          "navigation": {
-            "next": "add_devices"
-          }
-        },
-        {
-          "id": "add_devices",
-          "template": "add_devices"
-        }
-      ],
-      "name": {
-        "en": "Switch / plug",
-        "nl": "Schakelaar / stopcontact"
-      },
-      "class": "socket",
-      "capabilities": [
-        "onoff"
-      ],
-      "images": {
-        "small": "/drivers/socket/assets/images/small.png",
-        "large": "/drivers/socket/assets/images/large.png",
-        "xlarge": "/drivers/socket/assets/images/xlarge.png"
-      },
-      "settings": [
-        {
-          "type": "group",
-          "label": {
-            "en": "Hub connection",
-            "nl": "Verbinding met de hub"
-          },
-          "children": [
-            {
-              "id": "host",
-              "type": "text",
-              "label": {
-                "en": "IP address",
-                "nl": "IP-adres"
-              },
-              "value": ""
-            },
-            {
-              "id": "username",
-              "type": "text",
-              "label": {
-                "en": "Username",
-                "nl": "Gebruikersnaam"
-              },
-              "value": ""
-            },
-            {
-              "id": "password",
-              "type": "password",
-              "label": {
-                "en": "Password",
-                "nl": "Wachtwoord"
-              },
-              "value": ""
-            }
-          ]
-        }
-      ],
-      "id": "socket"
     }
   ],
   "discovery": {

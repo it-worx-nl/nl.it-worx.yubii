@@ -1,6 +1,6 @@
 {
   "id": "nl.it-worx.yubii",
-  "version": "0.2.5",
+  "version": "0.3.0",
   "compatibility": ">=12.0.0",
   "sdk": 3,
   "platforms": [
@@ -11,8 +11,8 @@
     "nl": "Yubii Home & Fibaro HC3"
   },
   "description": {
-    "en": "Your Yubii or Fibaro hub, right at home in Homey",
-    "nl": "Je Yubii- of Fibaro-hub, helemaal thuis in Homey"
+    "en": "Your shutters and awnings, smart and local",
+    "nl": "Je rolluiken en zonwering, slim en lokaal bediend"
   },
   "category": [
     "appliances"
@@ -49,12 +49,7 @@
       "shutter",
       "roller shutter",
       "blinds",
-      "local",
-      "gate",
-      "garage door",
-      "light",
-      "dimmer",
-      "sensor"
+      "local"
     ],
     "nl": [
       "Yubii",
@@ -67,12 +62,7 @@
       "rolluik",
       "rolluiken",
       "zonwering",
-      "lokaal",
-      "poort",
-      "garagedeur",
-      "lamp",
-      "dimmer",
-      "sensor"
+      "lokaal"
     ]
   },
   "source": "https://github.com/it-worx-nl/nl.it-worx.yubii",

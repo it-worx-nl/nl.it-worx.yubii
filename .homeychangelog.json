@@ -17,5 +17,9 @@
   "0.2.5": {
     "en": "New app and device images, new app icon, shorter description.",
     "nl": "Nieuwe app- en apparaatafbeeldingen, nieuw app-icoon, kortere beschrijving."
+  },
+  "0.3.0": {
+    "en": "Live version now supports shutters and awnings only (other device types stay in the test version). New description.",
+    "nl": "De live versie ondersteunt nu alleen rolluiken en zonwering (andere apparaattypen blijven in de testversie). Nieuwe beschrijving."
   }
 }
